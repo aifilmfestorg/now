@@ -83,8 +83,8 @@ body{margin:0;background:var(--bg);color:var(--white);font:17px/1.5 "Bricolage G
 a{color:var(--lime)}
 .wrap{max-width:860px;margin:0 auto}
 header{display:flex;justify-content:space-between;align-items:center;gap:16px;padding:18px 0;border-bottom:1px solid var(--line)}
-.wm{font-family:"Instrument Serif",Georgia,serif;font-size:24px;color:var(--white);text-decoration:none}
-.wm span{color:var(--lime)}
+.logo{display:block;line-height:0}
+.logo img{background:#fff}
 .enter{background:var(--gold);color:#0a0a0a;text-decoration:none;font-weight:600;padding:10px 18px;border-radius:999px;font-size:15px}
 h1{font-family:"Instrument Serif",Georgia,serif;font-weight:400;color:var(--lime);font-size:clamp(44px,8vw,84px);line-height:.95;margin:40px 0 12px}
 .lead{max-width:60ch;margin:0 0 10px}
@@ -110,10 +110,10 @@ def head(title, desc, url, extra=""):
             f'<link rel="canonical" href="{e(url)}">'
             f'<meta property="og:title" content="{e(title)}"><meta property="og:description" content="{e(desc)}">'
             f'<meta property="og:url" content="{e(url)}"><meta property="og:type" content="article">'
-            f'<meta name="theme-color" content="#0a0a0a">'
+            f'<meta name="theme-color" content="#0a0a0a"><link rel="icon" type="image/png" href="/assets/favicon-32.png">'
             f'<link rel="alternate" type="application/rss+xml" title="Right Now" href="{BASE}/feed.xml">'
             f'{extra}<style>{STYLE}</style></head><body><div class="wrap">'
-            f'<header><a class="wm" href="{HOME}">Film <span>Superintelligence</span></a>'
+            f'<header><a class="logo" href="{HOME}"><img src="/assets/logos/film-superintelligence-corner.png" width="62" height="70" alt="AI International Film Superintelligence"></a>'
             f'<a class="enter" href="https://filmfreeway.com/filmsuperintelligence">Submit your film</a></header>')
 
 
