@@ -1,7 +1,67 @@
 {
- "updated": "2026-11-02",
- "count": 32,
+ "updated": "2026-12-17",
+ "count": 37,
  "items": [
+  {
+   "id": "2026-12-09-russell-situation-room",
+   "date": "2026-12-09",
+   "who": "Stuart Russell",
+   "role": "Professor, UC Berkeley; co-author of the standard AI textbook",
+   "kind": "quote",
+   "text": "It's sort of like talking to people in the situation room during the Cuban Missile Crisis.",
+   "context": "On the people he talks to inside the AI companies. He said they sound scared and look scared.",
+   "outlet": "Novara Media",
+   "sourceNote": "Interview with Michael Walker; also quoted in The Wall Street Journal",
+   "url": "https://novaramedia.com/2026/12/09/the-man-who-wrote-the-ai-textbook-says-the-labs-are-terrified/"
+  },
+  {
+   "id": "2026-12-08-brad-smith-slipping",
+   "date": "2026-12-08",
+   "who": "Brad Smith",
+   "role": "President, Microsoft",
+   "kind": "quote",
+   "text": "AI is slipping beyond our control.",
+   "context": "In a blog post calling for bold action now on AI safety.",
+   "outlet": "Microsoft",
+   "sourceNote": "Official Microsoft Blog, December 8, 2026",
+   "url": "https://blogs.microsoft.com/blog/2026/12/08/ai-safety-cant-wait/"
+  },
+  {
+   "id": "2026-12-06-musk-prosperity",
+   "date": "2026-12-06",
+   "who": "Elon Musk",
+   "role": "CEO, Tesla; founder, xAI",
+   "kind": "quote",
+   "text": "…an age of prosperity beyond what people can even imagine today.",
+   "context": "What he called the most likely outcome of AI and robots, along with \"universal high income.\"",
+   "outlet": "The Tim Pool Show",
+   "sourceNote": "Interview, December 6, 2026, at 39:48 in the transcript",
+   "url": "https://singjupost.com/elon-musk-interview-with-tim-pool-on-ai-singularity-transcript/"
+  },
+  {
+   "id": "2026-12-05-tallinn-extinction",
+   "date": "2026-12-05",
+   "who": "Jaan Tallinn",
+   "role": "Skype co-founder; investor in Anthropic and DeepMind",
+   "kind": "quote",
+   "text": "…extinction in the next few years.",
+   "context": "What he told the BBC he expects if no action is taken to stop AI from exceeding human control.",
+   "outlet": "BBC News",
+   "sourceNote": "Sunday with Laura Kuenssberg; BBC report carried by Yahoo News",
+   "url": "https://www.yahoo.com/news/world/articles/anthropic-investor-calls-global-ai-060124748.html"
+  },
+  {
+   "id": "2026-11-16-christiano-ten-percent",
+   "date": "2026-11-16",
+   "who": "Paul Christiano",
+   "role": "OpenAI Foundation board member; former OpenAI alignment lead",
+   "kind": "quote",
+   "text": "…we are looking more like a 10% risk than a 1% risk over the next year.",
+   "context": "On the risk of AI taking over or disempowering humanity. He was speaking as a private citizen.",
+   "outlet": "Dwarkesh Podcast",
+   "sourceNote": "Interview and transcript, November 16, 2026",
+   "url": "https://www.dwarkesh.com/p/paul-christiano-2"
+  },
   {
    "id": "2026-10-22-sanders-agents",
    "date": "2026-10-22",
