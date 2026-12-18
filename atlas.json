@@ -1,6 +1,6 @@
 {
  "sample": true,
- "note": "Network layer: sample of countries. Bright layer: confirmed Film Superintelligence winners (16 films, 10 countries).",
+ "note": "Network layer: sample of countries. Bright layer: confirmed Film Superintelligence winners (19 films, 10 countries).",
  "countries": [
   {
    "name": "United States",
@@ -8,6 +8,14 @@
    "lon": -98,
    "lat": 39,
    "fs": [
+    {
+     "title": "Our Child",
+     "who": "Eugene Jhong",
+     "award": "Best Superintelligence · Best AI Religion · Audience Choice: Best Superintelligence Film",
+     "date": "December 2026",
+     "still": "media/img/fs-our-child.jpg",
+     "clip": ""
+    },
     {
      "title": "Something Wonderful",
      "who": "Gibran Evans",
@@ -102,6 +110,14 @@
    "lon": 104,
    "lat": 35,
    "fs": [
+    {
+     "title": "FPV",
+     "who": "Zizhong Jiang",
+     "award": "Best AI Warfare · Best Actor/Character",
+     "date": "December 2026",
+     "still": "media/img/fs-fpv.jpg",
+     "clip": ""
+    },
     {
      "title": "Planet 1001: AI-Reconstructed Terrestrial Archives",
      "who": "Hui Kuang, Junshu Fang",
@@ -240,6 +256,14 @@
    "lon": 2.2,
    "lat": 46.6,
    "fs": [
+    {
+     "title": "The Prompter",
+     "who": "Allan Ripley",
+     "award": "Best Neural Chip/Mind Control · Best International Short · Audience Choice: Most Surprising · Audience Choice: Best Use of AI",
+     "date": "December 2026",
+     "still": "media/img/fs-the-prompter.jpg",
+     "clip": ""
+    },
     {
      "title": "Cosmic Love",
      "who": "Alphonse Marcel",
